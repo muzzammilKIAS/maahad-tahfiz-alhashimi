@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="ms" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Maahad Tahfiz Alhashimi | معهد تحفيظ الهاشمي — The House of Quranic Knowledge</title>
+  <meta name="description" content="Menelusuri perjalanan ilmu, hafazan, pembentukan sahsiah dan pendidikan Islam di Maahad Tahfiz Alhashimi." />
+
+  <!-- Editorial & Arabic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#102D25',
+            emeraldMid: '#173E33',
+            royalGold: '#C6A568',
+            royalGoldLight: '#DFC48C',
+            warmIvory: '#F5F1E6',
+            midnightNavy: '#101C2B',
+            walnutBrown: '#745238',
+          },
+          fontFamily: {
+            editorial: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            arabic: ['"Amiri"', '"Noto Naskh Arabic"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --emerald-deep: #102D25;
+      --royal-gold: #C6A568;
+      --warm-ivory: #F5F1E6;
+      --midnight-navy: #101C2B;
+      --walnut-brown: #745238;
+      --surface-bg: #102D25;
+    }
+
+    body.night-theme {
+      --surface-bg: #0B1623;
+      background-color: #0B1623;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--surface-bg);
+      color: var(--warm-ivory);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.5s ease;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B1F19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(198, 165, 104, 0.45);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C6A568;
+    }
+
+    /* Glassmorphic Sanctuary Surfaces */
+    .sanctuary-glass {
+      background: linear-gradient(145deg, rgba(16, 45, 37, 0.84), rgba(16, 28, 43, 0.88));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(198, 165, 104, 0.28);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(245, 241, 230, 0.08);
+    }
+
+    .editorial-folio {
+      background: linear-gradient(165deg, rgba(23, 62, 51, 0.55), rgba(16, 28, 43, 0.72));
+      border: 1px solid rgba(198, 165, 104, 0.32);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+    }
+
+    .gold-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(198, 165, 104, 0.75), transparent);
+    }
+
+    /* Islamic Geometric Pattern Overlay */
+    .islamic-lattice-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C6A568' stroke-width='0.6' stroke-opacity='0.13'%3E%3Cpolygon points='40,4 50,30 76,40 50,50 40,76 30,50 4,40 30,30'/%3E%3Crect x='15' y='15' width='50' height='50'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Warm Sunbeam Glow Behind 2D Archway */
+    .arch-sunlight {
+      background: radial-gradient(ellipse at 50% 25%, rgba(223, 196, 140, 0.24) 0%, rgba(198, 165, 104, 0.08) 42%, transparent 72%);
+      transition: opacity 0.6s ease;
+    }
+    body.night-theme .arch-sunlight {
+      background: radial-gradient(ellipse at 50% 25%, rgba(125, 168, 214, 0.18) 0%, rgba(198, 165, 104, 0.09) 42%, transparent 72%);
+    }
+
+    /* Preloader Animations */
+    @keyframes slowRotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes counterRotate {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-star-cw {
+      animation: slowRotate 28s linear infinite;
+      transform-origin: center;
+    }
+    .animate-star-ccw {
+      animation: counterRotate 36s linear infinite;
+      transform-origin: center;
+    }
+    .animate-float-gentle {
+      animation: floatGentle 5s ease-in-out infinite;
+    }
+
+    /* Interactive 2D Architectural Map Zone */
+    .map-zone {
+      cursor: pointer;
+      transition: all 0.28s ease;
+    }
+    .map-zone:hover rect,
+    .map-zone:hover path,
+    .map-zone.active rect,
+    .map-zone.active path {
+      fill: rgba(198, 165, 104, 0.28);
+      stroke: #DFC48C;
+      stroke-width: 2;
+    }
+
+    /* Magnetic CTA micro-interaction */
+    .btn-royal {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, background-color 0.3s ease;
+    }
+    .btn-royal:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(198, 165, 104, 0.28);
+    }
+
+    /* RTL Adjustments */
+    html[dir="rtl"] .font-sans {
+      font-family: 'Noto Naskh Arabic', 'Plus Jakarta Sans', sans-serif;
+    }
+    html[dir="rtl"] .font-editorial {
+      font-family: 'Amiri', 'Playfair Display', serif;
+    }
+
+    /* Reduced Motion Support */
+    @media (prefers-reduced-motion: reduce) {
+      .animate-star-cw, .animate-star-ccw, .animate-float-gentle {
+        animation: none !important;
+      }
+      .btn-royal {
+        transition: none !important;
+      }
+      html {
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="selection:bg-royalGold selection:text-emeraldDeep">
+
+  <!-- ===================================================================== -->
+  <!-- 1. CINEMATIC LOADING EXPERIENCE                                       -->
+  <!-- ===================================================================== -->
+  <div id="preloader" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-emeraldDeep islamic-lattice-bg transition-opacity duration-700" role="status" aria-live="polite">
+    <div class="relative flex flex-col items-center px-6 text-center max-w-lg">
+      <!-- Animated Islamic 8-Pointed Rub el Hizb Star Ornament -->
+      <div class="relative w-28 h-28 mb-7 flex items-center justify-center">
+        <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_0_18px_rgba(198,165,104,0.35)]" aria-hidden="true">
+          <g class="animate-star-cw">
+            <rect x="26" y="26" width="68" height="68" fill="none" stroke="#C6A568" stroke-width="1.2" opacity="0.85" />
+            <rect x="26" y="26" width="68" height="68" fill="none" stroke="#C6A568" stroke-width="1.2" transform="rotate(45 60 60)" opacity="0.85" />
+          </g>
+          <g class="animate-star-ccw">
+            <circle cx="60" cy="60" r="24" fill="none" stroke="#F5F1E6" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.65" />
+            <polygon points="60,38 66,54 82,60 66,66 60,82 54,66 38,60 54,54" fill="none" stroke="#C6A568" stroke-width="1.3" />
+          </g>
+          <circle cx="60" cy="60" r="3.5" fill="#C6A568" />
+        </svg>
+      </div>
+
+      <p class="text-xs uppercase tracking-[0.34em] text-royalGold/90 mb-2">The House of Quranic Knowledge</p>
+      <h1 class="font-editorial text-2xl sm:text-3xl md:text-4xl font-semibold tracking-wide text-warmIvory">
+        MAAHAD TAHFIZ ALHASHIMI
+      </h1>
+      <p dir="rtl" lang="ar" class="font-arabic text-2xl sm:text-3xl text-royalGold mt-2 mb-7">
+        معهد تحفيظ الهاشمي
+      </p>
+
+      <!-- Thin Gold Progress Bar -->
+      <div class="w-64 sm:w-80 h-[2px] bg-warmIvory/15 rounded-full overflow-hidden mb-3">
+        <div id="preloader-bar" class="h-full bg-gradient-to-r from-royalGold/60 via-royalGoldLight to-royalGold w-0 transition-all duration-200"></div>
+      </div>
+      <div class="flex items-center justify-between w-64 sm:w-80 text-[11px] tracking-widest uppercase text-warmIvory/65">
+        <span id="preloader-status">Menyediakan Ruang Ilmu &amp; Seni Bina...</span>
+        <span id="preloader-percent">0%</span>
+      </div>
+
+      <button id="skip-preloader-btn" type="button" class="mt-8 px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-warmIvory/75 hover:text-royalGold border border-warmIvory/20 hover:border-royalGold/60 rounded-full transition">
+        Langkau / Skip
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. MINIMALIST FLOATING TOP NAVIGATION BAR                             -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-30 transition-all duration-300" id="main-navbar">
+    <!-- Top Scroll Progress Line -->
+    <div class="w-full h-[2px] bg-warmIvory/10">
+      <div id="global-scroll-progress" class="h-full bg-gradient-to-r from-royalGold via-royalGoldLight to-royalGold w-0 transition-all duration-100"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3">
+      <nav class="sanctuary-glass rounded-2xl px-4 py-2.5 flex items-center justify-between gap-3" aria-label="Navigasi Utama">
+        <!-- School Brand & Logo Placeholder -->
+        <button type="button" onclick="navigateToSection('utama')" class="flex items-center gap-3 text-start group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl border border-royalGold/50 bg-emeraldDeep/90 flex items-center justify-center shrink-0 group-hover:border-royalGold transition" title="[Masukkan logo rasmi]">
+            <svg viewBox="0 0 40 40" class="w-6 h-6 text-royalGold" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="20,4 25,15 36,20 25,25 20,36 15,25 4,20 15,15" />
+              <circle cx="20" cy="20" r="5" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-editorial text-sm sm:text-base font-semibold tracking-wide text-warmIvory group-hover:text-royalGold transition">
+              MAAHAD TAHFIZ ALHASHIMI
+            </span>
+            <span dir="rtl" lang="ar" class="block font-arabic text-xs sm:text-sm text-royalGold/90">
+              معهد تحفيظ الهاشمي
+            </span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="hidden xl:flex items-center gap-1 text-[11px] font-medium tracking-[0.14em] uppercase" id="desktop-nav-links">
+          <li><button type="button" data-nav="utama" onclick="navigateToSection('utama')" class="nav-item px-3 py-2 rounded-lg text-royalGold bg-royalGold/10 transition">UTAMA</button></li>
+          <li><button type="button" data-nav="tentang" onclick="navigateToSection('tentang')" class="nav-item px-3 py-2 rounded-lg text-warmIvory/80 hover:text-royalGold transition">TENTANG KAMI</button></li>
+          <li><button type="button" data-nav="pengajian" onclick="navigateToSection('pengajian')" class="nav-item px-3 py-2 rounded-lg text-warmIvory/80 hover:text-royalGold transition">PENGAJIAN</button></li>
+          <li><button type="button" data-nav="kehidupan" onclick="navigateToSection('kehidupan')" class="nav-item px-3 py-2 rounded-lg text-warmIvory/80 hover:text-royalGold transition">KEHIDUPAN MAAHAD</button></li>
+          <li><button type="button" data-nav="berita" onclick="navigateToSection('berita')" class="nav-item px-3 py-2 rounded-lg text-warmIvory/80 hover:text-royalGold transition">BERITA</button></li>
+          <li><button type="button" data-nav="kemasukan" onclick="navigateToSection('kemasukan')" class="nav-item px-3 py-2 rounded-lg text-warmIvory/80 hover:text-royalGold transition">KEMASUKAN</button></li>
+          <li><button type="button" data-nav="hubungi" onclick="navigateToSection('hubungi')" class="nav-item px-3 py-2 rounded-lg text-warmIvory/80 hover:text-royalGold transition">HUBUNGI KAMI</button></li>
+        </ul>
+
+        <!-- Right Controls: Day/Night Atmosphere + Audio + Language Switcher + Mobile Hamburger -->
+        <div class="flex items-center gap-2">
+          <!-- Day / Night Atmosphere Toggle -->
+          <button type="button" id="btn-lighting" onclick="toggleDayNight()" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-midnightNavy/80 border border-royalGold/30 text-[11px] text-warmIvory/85 hover:text-royalGold hover:border-royalGold/60 transition" title="Tukar Suasana Cahaya Pagi / Malam">
+            <svg class="w-3.5 h-3.5 text-royalGold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <span id="label-lighting">Cahaya Pagi</span>
+          </button>
+
+          <!-- Ambient Audio Toggle -->
+          <button type="button" id="btn-audio" onclick="toggleAmbientAudio()" class="p-2 rounded-full bg-midnightNavy/80 border border-royalGold/30 text-warmIvory/85 hover:text-royalGold transition" title="Audio Suasana Tenang">
+            <svg id="icon-audio-off" class="w-3.5 h-3.5 text-warmIvory/70" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+            </svg>
+            <svg id="icon-audio-on" class="hidden w-3.5 h-3.5 text-royalGold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+            </svg>
+          </button>
+
+          <!-- Language Switcher (BM / EN / AR) -->
+          <div class="flex items-center bg-midnightNavy/80 border border-royalGold/30 rounded-full p-0.5 text-[11px]" role="group" aria-label="Pilihan Bahasa">
+            <button type="button" onclick="setLanguage('ms')" data-lang="ms" class="lang-btn px-2 py-1 rounded-full font-semibold bg-royalGold/25 text-royalGold transition">BM</button>
+            <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2 py-1 rounded-full text-warmIvory/70 hover:text-warmIvory transition">EN</button>
+            <button type="button" onclick="setLanguage('ar')" data-lang="ar" class="lang-btn px-2 py-1 rounded-full font-arabic text-xs text-warmIvory/70 hover:text-warmIvory transition">عربي</button>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" id="mobile-menu-toggle" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl border border-royalGold/30 text-warmIvory hover:text-royalGold hover:border-royalGold transition" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka Menu Navigasi">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden max-w-7xl mx-auto px-4 sm:px-6 pt-2">
+      <div class="sanctuary-glass rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between pb-2 border-b border-royalGold/20">
+          <span class="text-xs text-royalGold uppercase tracking-wider">Suasana Paparan</span>
+          <button type="button" onclick="toggleDayNight()" class="px-3 py-1 rounded-full bg-midnightNavy border border-royalGold/35 text-xs text-warmIvory">
+            Tukar Cahaya Pagi / Malam
+          </button>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-xs uppercase tracking-wider">
+          <button type="button" onclick="navigateToSection('utama'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-warmIvory">01. Utama</button>
+          <button type="button" onclick="navigateToSection('tentang'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-warmIvory">02. Tentang Kami</button>
+          <button type="button" onclick="navigateToSection('pengajian'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-warmIvory">03. Pengajian</button>
+          <button type="button" onclick="navigateToSection('kehidupan'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-warmIvory">04. Kehidupan Maahad</button>
+          <button type="button" onclick="navigateToSection('berita'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-warmIvory">05. Berita</button>
+          <button type="button" onclick="navigateToSection('kemasukan'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-warmIvory">06. Kemasukan</button>
+          <button type="button" onclick="navigateToSection('hubungi'); toggleMobileMenu(false);" class="p-2.5 text-start rounded-lg hover:bg-royalGold/15 text-royalGold font-semibold col-span-2 sm:col-span-1">07. Hubungi Kami</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 3. EDITORIAL 2D ARCHITECTURAL SANCTUARY EXPERIENCE                    -->
+  <!-- ===================================================================== -->
+  <main class="relative z-10">
+
+    <!-- =================================================================== -->
+    <!-- BAB 01: GERBANG UTAMA (2D ARCHITECTURAL PORTAL HERO)                -->
+    <!-- =================================================================== -->
+    <section id="section-utama" class="relative min-h-screen pt-28 pb-20 px-4 sm:px-6 lg:px-8 flex items-center overflow-hidden islamic-lattice-bg border-b border-royalGold/25">
+      <!-- Warm Architectural Sunlight Halo -->
+      <div class="arch-sunlight absolute inset-0 pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left 7 Cols: Editorial Headline & CTAs -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full sanctuary-glass">
+            <span class="w-1.5 h-1.5 rounded-full bg-royalGold"></span>
+            <span class="text-[11px] uppercase tracking-[0.24em] text-royalGold font-medium" data-i18n="scene1Badge">Bab 01 • Gerbang Ilmu al-Quran</span>
+          </div>
+
+          <h1 class="font-editorial text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-warmIvory leading-[1.12]">
+            MAAHAD TAHFIZ ALHASHIMI
+          </h1>
+
+          <p dir="rtl" lang="ar" class="font-arabic text-3xl sm:text-4xl lg:text-5xl text-royalGold">
+            معهد تحفيظ الهاشمي
+          </p>
+
+          <p class="font-editorial italic text-xl sm:text-2xl text-royalGoldLight" data-i18n="heroTagline">
+            “Membina Generasi al-Quran, Membentuk Insan Berilmu.”
+          </p>
+
+          <p class="text-sm sm:text-base text-warmIvory/85 max-w-2xl leading-relaxed" data-i18n="heroSupport">
+            Menelusuri perjalanan ilmu, hafazan, pembentukan sahsiah dan pendidikan Islam dalam suasana yang tenang, beradab dan terpandu.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="pt-2 flex flex-wrap items-center gap-3.5">
+            <button type="button" onclick="navigateToSection('tentang')" class="btn-royal px-7 py-3.5 rounded-full bg-royalGold text-emeraldDeep font-semibold text-xs uppercase tracking-[0.2em] flex items-center gap-2.5">
+              <span data-i18n="ctaExplore">TEROKAI MAAHAD</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </button>
+            <button type="button" onclick="navigateToSection('kemasukan')" class="btn-royal px-7 py-3.5 rounded-full sanctuary-glass text-warmIvory hover:text-royalGold font-medium text-xs uppercase tracking-[0.2em]">
+              <span data-i18n="ctaAdmissions">MAKLUMAT KEMASUKAN</span>
+            </button>
+          </div>
+
+          <!-- Quick Jump Pills -->
+          <div class="pt-4 border-t border-royalGold/20 flex flex-wrap items-center gap-2 text-xs text-warmIvory/75">
+            <span class="text-royalGold font-medium uppercase tracking-wider text-[11px]">Navigasi Pantas:</span>
+            <button type="button" onclick="navigateToSection('pengajian')" class="px-3 py-1 rounded-full bg-emeraldMid/50 hover:bg-royalGold/20 border border-royalGold/25 transition">Struktur Pengajian</button>
+            <button type="button" onclick="navigateToSection('kehidupan')" class="px-3 py-1 rounded-full bg-emeraldMid/50 hover:bg-royalGold/20 border border-royalGold/25 transition">Kehidupan Maahad</button>
+            <button type="button" onclick="navigateToSection('berita')" class="px-3 py-1 rounded-full bg-emeraldMid/50 hover:bg-royalGold/20 border border-royalGold/25 transition">Pengumuman Rasmi</button>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Bespoke 2D Islamic Mihrab / Ogee Archway Illustration -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md animate-float-gentle">
+            <div class="sanctuary-glass rounded-t-[180px] rounded-b-3xl p-5 sm:p-7 border border-royalGold/45">
+              <svg viewBox="0 0 400 470" class="w-full h-auto" role="img" aria-label="Ilustrasi Gerbang Seni Bina Islamik Maahad Tahfiz Alhashimi">
+                <defs>
+                  <linearGradient id="archBgGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#1A473A" />
+                    <stop offset="55%" stop-color="#102D25" />
+                    <stop offset="100%" stop-color="#101C2B" />
+                  </linearGradient>
+                  <linearGradient id="goldStrokeGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#DFC48C" />
+                    <stop offset="50%" stop-color="#C6A568" />
+                    <stop offset="100%" stop-color="#9A7B42" />
+                  </linearGradient>
+                  <radialGradient id="lanternGlow" cx="50%" cy="38%" r="48%">
+                    <stop offset="0%" stop-color="#FFE7A8" stop-opacity="0.42" />
+                    <stop offset="100%" stop-color="#C6A568" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+
+                <!-- Outer Arch Frame -->
+                <path d="M 28,450 L 28,195 Q 28,95 200,22 Q 372,95 372,195 L 372,450 Z" fill="url(#archBgGrad)" stroke="url(#goldStrokeGrad)" stroke-width="2.5" />
+                <!-- Inner Secondary Pointed Arch -->
+                <path d="M 52,450 L 52,202 Q 52,115 200,48 Q 348,115 348,202 L 348,450 Z" fill="none" stroke="#C6A568" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+                <!-- Warm Lantern Light Aura -->
+                <circle cx="200" cy="180" r="145" fill="url(#lanternGlow)" />
+
+                <!-- Hanging Islamic Brass Lantern -->
+                <line x1="200" y1="48" x2="200" y2="118" stroke="#C6A568" stroke-width="1.5" />
+                <polygon points="200,118 184,136 216,136" fill="none" stroke="#DFC48C" stroke-width="1.5" />
+                <rect x="186" y="136" width="28" height="36" rx="4" fill="rgba(223,196,140,0.22)" stroke="#DFC48C" stroke-width="1.5" />
+                <polygon points="184,172 216,172 200,192" fill="none" stroke="#DFC48C" stroke-width="1.5" />
+
+                <!-- Central 8-Pointed Rub el Hizb Star Emblem -->
+                <g transform="translate(200, 268)">
+                  <rect x="-38" y="-38" width="76" height="76" fill="none" stroke="#C6A568" stroke-width="1.2" opacity="0.8" />
+                  <rect x="-38" y="-38" width="76" height="76" fill="none" stroke="#C6A568" stroke-width="1.2" transform="rotate(45)" opacity="0.8" />
+                  <circle cx="0" cy="0" r="22" fill="rgba(16,45,37,0.85)" stroke="#DFC48C" stroke-width="1.2" />
+                  <polygon points="0,-14 4,-4 14,0 4,4 0,14 -4,4 -14,0 -4,-4" fill="#C6A568" />
+                </g>
+
+                <!-- Stylized Open Quran on Rehal Stand at Base -->
+                <g transform="translate(200, 385)">
+                  <line x1="-34" y1="36" x2="34" y2="-4" stroke="#C6A568" stroke-width="3" stroke-linecap="round" />
+                  <line x1="34" y1="36" x2="-34" y2="-4" stroke="#C6A568" stroke-width="3" stroke-linecap="round" />
+                  <path d="M -52,-12 Q -25,-22 0,-8 Q 25,-22 52,-12 L 46,6 Q 22,-4 0,8 Q -22,-4 -46,6 Z" fill="#F5F1E6" stroke="#C6A568" stroke-width="1.5" />
+                </g>
+
+                <!-- Flanking Columns -->
+                <rect x="36" y="205" width="12" height="245" fill="rgba(198,165,104,0.16)" stroke="#C6A568" stroke-width="1" />
+                <rect x="352" y="205" width="12" height="245" fill="rgba(198,165,104,0.16)" stroke="#C6A568" stroke-width="1" />
+              </svg>
+              <div class="pt-3 text-center">
+                <p class="font-editorial italic text-sm text-royalGoldLight">“Ilmu. Hafazan. Akhlak.”</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- BAB 02: TENTANG KAMI — RUMAH ILMU & TURATH (INTERACTIVE FOLIO)      -->
+    <!-- =================================================================== -->
+    <section id="section-tentang" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-b border-royalGold/20">
+      <div class="max-w-7xl mx-auto space-y-10">
+        <div class="max-w-3xl">
+          <span class="text-xs uppercase tracking-[0.25em] text-royalGold font-semibold block mb-2">Bab 02 • Rumah Ilmu &amp; Turath</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-warmIvory mb-3">
+            Identiti, Falsafah &amp; Tadbir Urus Maahad
+          </h2>
+          <p class="text-sm sm:text-base text-warmIvory/80 leading-relaxed">
+            Pilih mana-mana teras institusi di bawah untuk membaca maklumat rasmi Maahad Tahfiz Alhashimi. Semua bahagian disediakan dalam bentuk templat rasmi yang boleh dikemas kini melalui konfigurasi pentadbiran.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+          <!-- Left 4 Cols: Pillar Navigation List -->
+          <div class="lg:col-span-4 space-y-2.5" id="about-pillar-tabs" role="tablist">
+            <!-- Populated dynamically from SCHOOL_CONFIG.pillars -->
+          </div>
+
+          <!-- Right 8 Cols: Active Editorial Folio Reader -->
+          <div class="lg:col-span-8 editorial-folio rounded-3xl p-6 sm:p-10 islamic-lattice-bg" id="about-folio-reader">
+            <!-- Populated dynamically when a pillar is selected -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- BAB 03: PERJALANAN AL-QURAN — KURIKULUM & GARIS MASA INTERAKTIF     -->
+    <!-- =================================================================== -->
+    <section id="section-pengajian" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnightNavy/55 border-b border-royalGold/20">
+      <div class="max-w-7xl mx-auto space-y-14">
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <span class="text-xs uppercase tracking-[0.25em] text-royalGold font-semibold block mb-2">Bab 03 • Perjalanan al-Quran</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-warmIvory mb-3">
+              Struktur Pengajian &amp; Halaqah Ilmu
+            </h2>
+            <p class="text-sm sm:text-base text-warmIvory/80 leading-relaxed">
+              Pendekatan pendidikan menggabungkan hafazan al-Quran, pemantapan tajwid, pengajian ilmu Islam, bahasa Arab serta pembentukan sahsiah yang seimbang.
+            </p>
+          </div>
+          <span class="px-3.5 py-1.5 rounded-full bg-royalGold/15 border border-royalGold/35 text-royalGold text-xs w-fit">
+            Kategori Sementara • Boleh Disunting
+          </span>
+        </div>
+
+        <!-- 6 Interactive Curriculum Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="curriculum-cards-grid">
+          <!-- Populated dynamically from SCHOOL_CONFIG.curriculum -->
+        </div>
+
+        <!-- Interactive 5-Stage Educational Journey Timeline -->
+        <div class="sanctuary-glass rounded-3xl p-6 sm:p-9 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-royalGold/20 pb-4">
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.22em] text-royalGold font-semibold">Garis Masa Bimbingan</span>
+              <h3 class="font-editorial text-2xl text-warmIvory mt-0.5">Tahap Perjalanan Pendidikan Pelajar</h3>
+            </div>
+            <span class="text-xs text-warmIvory/65">Klik setiap tahap untuk melihat fokus bimbingan</span>
+          </div>
+
+          <!-- Stage Selector Pills -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5" id="journey-stage-buttons">
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- Active Stage Spotlight Card -->
+          <div id="journey-stage-detail" class="p-5 sm:p-6 rounded-2xl bg-emeraldDeep/80 border border-royalGold/35">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- BAB 04: KEHIDUPAN MAAHAD — PELAN LAMAN INTERAKTIF & GALERI KONSEP   -->
+    <!-- =================================================================== -->
+    <section id="section-kehidupan" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-b border-royalGold/20">
+      <div class="max-w-7xl mx-auto space-y-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <span class="text-xs uppercase tracking-[0.25em] text-royalGold font-semibold block mb-2">Bab 04 • Kehidupan Maahad</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-warmIvory mb-3">
+              Pelan Laman &amp; Kemudahan Kampus
+            </h2>
+            <p class="text-sm sm:text-base text-warmIvory/80 leading-relaxed">
+              Klik mana-mana ruang pada pelan seni bina 2D atau kad kemudahan di bawah untuk melihat perincian prasarana. Semua paparan dilabel sebagai <em>Visualisasi Konsep</em> sehingga gambar sebenar dimuat naik.
+            </p>
+          </div>
+          <span class="px-3.5 py-1.5 rounded-full border border-royalGold/45 text-royalGold text-xs uppercase tracking-wider w-fit">
+            Visualisasi Konsep
+          </span>
+        </div>
+
+        <!-- Interactive 2D Architectural Sanctuary Blueprint Map + Spotlight -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <div class="lg:col-span-7 sanctuary-glass rounded-3xl p-5 sm:p-7 flex flex-col justify-between">
+            <div class="flex items-center justify-between text-xs text-warmIvory/70 mb-3">
+              <span class="uppercase tracking-wider text-royalGold font-semibold">Pelan Skematik Laman Maahad (2D)</span>
+              <span>Klik zon untuk meninjau</span>
+            </div>
+
+            <svg viewBox="0 0 640 360" class="w-full h-auto rounded-2xl bg-[#0D241E] border border-royalGold/30 p-2" role="img" aria-label="Pelan Skematik 2D Laman Maahad Tahfiz Alhashimi">
+              <!-- Courtyard Outer Frame -->
+              <rect x="16" y="16" width="608" height="328" rx="16" fill="none" stroke="#C6A568" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.55" />
+
+              <!-- Central Courtyard Garden & Fountain -->
+              <circle cx="320" cy="180" r="36" fill="rgba(44,110,99,0.35)" stroke="#C6A568" stroke-width="1.5" />
+              <text x="320" y="184" text-anchor="middle" fill="#DFC48C" font-size="10" font-family="Plus Jakarta Sans, sans-serif">Laman Tengah</text>
+
+              <!-- Zone 0: Bilik Darjah -->
+              <g class="map-zone active" data-fac-idx="0" onclick="selectFacilityZone(0)">
+                <rect x="42" y="38" width="175" height="92" rx="12" fill="rgba(23,62,51,0.75)" stroke="#C6A568" stroke-width="1.2" />
+                <text x="129" y="80" text-anchor="middle" fill="#F5F1E6" font-size="13" font-weight="600">Bilik Darjah &amp; Halaqah</text>
+                <text x="129" y="98" text-anchor="middle" fill="#C6A568" font-size="10">Zon Akademik &amp; Tahfiz</text>
+              </g>
+
+              <!-- Zone 1: Surau -->
+              <g class="map-zone" data-fac-idx="1" onclick="selectFacilityZone(1)">
+                <rect x="235" y="38" width="170" height="92" rx="12" fill="rgba(23,62,51,0.75)" stroke="#C6A568" stroke-width="1.2" />
+                <text x="320" y="80" text-anchor="middle" fill="#F5F1E6" font-size="13" font-weight="600">Surau &amp; Dewan Solat</text>
+                <text x="320" y="98" text-anchor="middle" fill="#C6A568" font-size="10">Nadi Kerohanian</text>
+              </g>
+
+              <!-- Zone 2: Perpustakaan -->
+              <g class="map-zone" data-fac-idx="2" onclick="selectFacilityZone(2)">
+                <rect x="423" y="38" width="175" height="92" rx="12" fill="rgba(23,62,51,0.75)" stroke="#C6A568" stroke-width="1.2" />
+                <text x="510" y="80" text-anchor="middle" fill="#F5F1E6" font-size="13" font-weight="600">Perpustakaan Turath</text>
+                <text x="510" y="98" text-anchor="middle" fill="#C6A568" font-size="10">Rujukan &amp; Kitab</text>
+              </g>
+
+              <!-- Zone 3: Asrama -->
+              <g class="map-zone" data-fac-idx="3" onclick="selectFacilityZone(3)">
+                <rect x="42" y="230" width="175" height="92" rx="12" fill="rgba(23,62,51,0.75)" stroke="#C6A568" stroke-width="1.2" />
+                <text x="129" y="272" text-anchor="middle" fill="#F5F1E6" font-size="13" font-weight="600">Asrama Pelajar</text>
+                <text x="129" y="290" text-anchor="middle" fill="#C6A568" font-size="10">Kediaman Terkawal</text>
+              </g>
+
+              <!-- Zone 4: Dewan Makan -->
+              <g class="map-zone" data-fac-idx="4" onclick="selectFacilityZone(4)">
+                <rect x="235" y="230" width="170" height="92" rx="12" fill="rgba(23,62,51,0.75)" stroke="#C6A568" stroke-width="1.2" />
+                <text x="320" y="272" text-anchor="middle" fill="#F5F1E6" font-size="13" font-weight="600">Dewan Makan</text>
+                <text x="320" y="290" text-anchor="middle" fill="#C6A568" font-size="10">Sajian Harian</text>
+              </g>
+
+              <!-- Zone 5: Aktiviti & Kokurikulum -->
+              <g class="map-zone" data-fac-idx="5" onclick="selectFacilityZone(5)">
+                <rect x="423" y="230" width="175" height="92" rx="12" fill="rgba(23,62,51,0.75)" stroke="#C6A568" stroke-width="1.2" />
+                <text x="510" y="272" text-anchor="middle" fill="#F5F1E6" font-size="13" font-weight="600">Laman Kokurikulum</text>
+                <text x="510" y="290" text-anchor="middle" fill="#C6A568" font-size="10">Riadah &amp; Kepimpinan</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Selected Facility Spotlight Card -->
+          <div class="lg:col-span-5 sanctuary-glass rounded-3xl p-6 sm:p-8 flex flex-col justify-between" id="facility-spotlight-card">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Facility Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="facilities-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- BAB 05: PAMERAN DIGITAL — BERITA, PROGRAM & PENCAPAIAN              -->
+    <!-- =================================================================== -->
+    <section id="section-berita" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-midnightNavy/55 border-b border-royalGold/20">
+      <div class="max-w-7xl mx-auto space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <span class="text-xs uppercase tracking-[0.25em] text-royalGold font-semibold block mb-2">Bab 05 • Galeri Pameran Digital</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-warmIvory mb-3">
+              Pencapaian, Program &amp; Pengumuman Rasmi
+            </h2>
+            <p class="text-sm sm:text-base text-warmIvory/80 leading-relaxed">
+              Ruangan hebahan rasmi untuk berkongsi perkembangan aktiviti semasa, program tarbiah serta pencapaian pelajar apabila disahkan oleh pihak pengurusan maahad.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap gap-2" id="inline-news-filters">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Filtered News Exhibition Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="inline-news-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- BAB 06: KEMASUKAN & HUBUNGI KAMI (ADMISSIONS & ENQUIRY FORM)        -->
+    <!-- =================================================================== -->
+    <div id="editorial-anchor" class="relative z-20 bg-gradient-to-b from-emeraldDeep/95 via-emeraldDeep to-midnightNavy islamic-lattice-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 space-y-16">
+
+        <!-- Sunlit Sanctuary Arch Banner -->
+        <div class="sanctuary-glass rounded-3xl p-8 sm:p-12 text-center max-w-4xl mx-auto relative overflow-hidden">
+          <div class="arch-sunlight absolute inset-0 pointer-events-none"></div>
+          <span class="relative inline-block text-xs uppercase tracking-[0.26em] text-royalGold font-semibold mb-2">
+            Bab 06 • Gerbang Taman Ilmu
+          </span>
+          <h2 class="relative font-editorial text-3xl sm:text-4xl lg:text-5xl font-semibold text-warmIvory mb-3">
+            Mulakan Perjalanan Ilmu Bersama Kami
+          </h2>
+          <p class="relative text-sm sm:text-base text-warmIvory/85 max-w-2xl mx-auto mb-7 leading-relaxed">
+            Kenali Maahad Tahfiz Alhashimi dan terokai peluang pendidikan untuk anak anda. Semak panduan pendaftaran di bawah atau ajukan pertanyaan terus kepada pihak pengurusan.
+          </p>
+          <div class="relative flex flex-wrap justify-center gap-3.5">
+            <a href="#section-kemasukan-full" class="btn-royal px-6 py-3 rounded-full bg-royalGold text-emeraldDeep font-semibold text-xs uppercase tracking-[0.18em]">
+              MAKLUMAT PENDAFTARAN
+            </a>
+            <a href="#section-hubungi-full" class="btn-royal px-6 py-3 rounded-full border border-royalGold/60 text-warmIvory hover:text-royalGold font-medium text-xs uppercase tracking-[0.18em]">
+              HUBUNGI KAMI
+            </a>
+          </div>
+        </div>
+
+        <!-- Section: Panduan Kemasukan & Pertanyaan Ibu Bapa -->
+        <section id="section-kemasukan-full" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <!-- Left 7 Cols: Editable Admissions Tabs -->
+          <div class="lg:col-span-7 sanctuary-glass rounded-3xl p-6 sm:p-9">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="text-xs uppercase tracking-[0.24em] text-royalGold font-semibold">Pendaftaran &amp; Kemasukan</span>
+              <span class="px-3 py-1 rounded-full bg-royalGold/15 text-royalGold text-[11px]">Templat Boleh Disunting</span>
+            </div>
+            <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-warmIvory mb-3">
+              Panduan &amp; Maklumat Permohonan
+            </h3>
+            <p class="text-sm text-warmIvory/80 mb-6">
+              Semua butiran di bawah disediakan sebagai struktur rasmi yang boleh dikemas kini oleh pentadbiran maahad.
+            </p>
+
+            <!-- Admissions Tabs -->
+            <div class="flex flex-wrap gap-2 pb-4 mb-6 border-b border-royalGold/20" id="admissions-tab-buttons" role="tablist">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Active Tab Content -->
+            <div id="admissions-tab-content" class="min-h-[220px] text-sm text-warmIvory/90 leading-relaxed space-y-4">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Right 5 Cols: Functional Frontend Enquiry Form (Demonstration Mode) -->
+          <div id="section-hubungi-full" class="lg:col-span-5 sanctuary-glass rounded-3xl p-6 sm:p-9">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/35 text-amber-200 text-[11px] mb-3">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-300"></span>
+              <span>Mod Demonstrasi • Tiada pelayan disambungkan</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-warmIvory mb-1">
+              Borang Pertanyaan Ibu Bapa
+            </h3>
+            <p class="text-xs text-warmIvory/75 mb-5">
+              Lengkapkan maklumat di bawah untuk tujuan semakan awal atau jana mesej terus ke saluran WhatsApp rasmi apabila dikonfigurasikan.
+            </p>
+
+            <form id="enquiry-form" novalidate class="space-y-4">
+              <div>
+                <label for="parentName" class="block text-xs uppercase tracking-wider text-royalGold mb-1.5">Nama Ibu Bapa atau Penjaga *</label>
+                <input type="text" id="parentName" name="parentName" required placeholder="Contoh: Ahmad bin Abdullah"
+                  class="w-full px-4 py-2.5 rounded-xl bg-midnightNavy/80 border border-royalGold/30 text-warmIvory placeholder-warmIvory/35 text-sm focus:outline-none focus:border-royalGold" />
+                <p class="hidden text-xs text-rose-300 mt-1" id="err-parentName"></p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="sm:col-span-2">
+                  <label for="studentName" class="block text-xs uppercase tracking-wider text-royalGold mb-1.5">Nama Bakal Pelajar *</label>
+                  <input type="text" id="studentName" name="studentName" required placeholder="Nama penuh anak"
+                    class="w-full px-4 py-2.5 rounded-xl bg-midnightNavy/80 border border-royalGold/30 text-warmIvory placeholder-warmIvory/35 text-sm focus:outline-none focus:border-royalGold" />
+                  <p class="hidden text-xs text-rose-300 mt-1" id="err-studentName"></p>
+                </div>
+                <div>
+                  <label for="studentAge" class="block text-xs uppercase tracking-wider text-royalGold mb-1.5">Umur *</label>
+                  <input type="number" id="studentAge" name="studentAge" min="5" max="25" required placeholder="Tahun"
+                    class="w-full px-4 py-2.5 rounded-xl bg-midnightNavy/80 border border-royalGold/30 text-warmIvory placeholder-warmIvory/35 text-sm focus:outline-none focus:border-royalGold" />
+                  <p class="hidden text-xs text-rose-300 mt-1" id="err-studentAge"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="phone" class="block text-xs uppercase tracking-wider text-royalGold mb-1.5">Nombor Telefon *</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="01X-XXXXXXX"
+                    class="w-full px-4 py-2.5 rounded-xl bg-midnightNavy/80 border border-royalGold/30 text-warmIvory placeholder-warmIvory/35 text-sm focus:outline-none focus:border-royalGold" />
+                  <p class="hidden text-xs text-rose-300 mt-1" id="err-phone"></p>
+                </div>
+                <div>
+                  <label for="email" class="block text-xs uppercase tracking-wider text-royalGold mb-1.5">E-mel *</label>
+                  <input type="email" id="email" name="email" required placeholder="nama@contoh.com"
+                    class="w-full px-4 py-2.5 rounded-xl bg-midnightNavy/80 border border-royalGold/30 text-warmIvory placeholder-warmIvory/35 text-sm focus:outline-none focus:border-royalGold" />
+                  <p class="hidden text-xs text-rose-300 mt-1" id="err-email"></p>
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs uppercase tracking-wider text-royalGold mb-1.5">Pertanyaan *</label>
+                <textarea id="message" name="message" rows="3" required placeholder="Nyatakan soalan berkaitan kemasukan, sesi pengajian atau lawatan..."
+                  class="w-full px-4 py-2.5 rounded-xl bg-midnightNavy/80 border border-royalGold/30 text-warmIvory placeholder-warmIvory/35 text-sm focus:outline-none focus:border-royalGold"></textarea>
+                <p class="hidden text-xs text-rose-300 mt-1" id="err-message"></p>
+              </div>
+
+              <div class="pt-1 flex flex-col sm:flex-row gap-3">
+                <button type="submit" class="btn-royal flex-1 py-3 px-5 rounded-full bg-royalGold text-emeraldDeep font-semibold text-xs uppercase tracking-[0.18em]">
+                  Sahkan Pertanyaan (Demo)
+                </button>
+                <button type="button" onclick="handleWhatsAppInquiry()" class="py-3 px-5 rounded-full border border-emerald-400/50 text-emerald-200 hover:bg-emerald-500/15 font-medium text-xs uppercase tracking-wider transition">
+                  Templat WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <!-- Demonstration Submission Receipt Box -->
+            <div id="form-demo-result" class="hidden mt-5 p-4 rounded-2xl bg-midnightNavy/90 border border-royalGold/45 text-xs space-y-2">
+              <div class="flex items-center justify-between text-royalGold font-semibold uppercase tracking-wider">
+                <span>Ringkasan Sedia Dihantar (Mod Demonstrasi)</span>
+                <button type="button" onclick="document.getElementById('form-demo-result').classList.add('hidden')" class="text-warmIvory/60 hover:text-warmIvory">Tutup</button>
+              </div>
+              <p class="text-warmIvory/80 leading-relaxed">
+                <strong>Nota Penting:</strong> Laman ini sedang beroperasi dalam <em>Mod Demonstrasi</em> dan belum disambungkan ke pelayan atau pangkalan data rasmi maahad.
+              </p>
+              <pre id="form-demo-summary" class="p-3 rounded-xl bg-emeraldDeep/80 text-warmIvory/90 whitespace-pre-wrap font-sans text-xs border border-royalGold/20"></pre>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 4. ELEGANT DARK EMERALD FOOTER                                    -->
+      <!-- ================================================================= -->
+      <footer class="border-t border-royalGold/25 bg-[#0B201A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-royalGold/15">
+            <!-- Brand Identity -->
+            <div class="lg:col-span-2 space-y-3">
+              <h2 class="font-editorial text-2xl font-semibold text-warmIvory">MAAHAD TAHFIZ ALHASHIMI</h2>
+              <p dir="rtl" lang="ar" class="font-arabic text-2xl text-royalGold">معهد تحفيظ الهاشمي</p>
+              <p class="font-editorial italic text-base text-royalGoldLight">“Ilmu. Hafazan. Akhlak.”</p>
+              <p class="text-xs text-warmIvory/70 max-w-md leading-relaxed">
+                Platform digital rasmi bagi memperkenalkan identiti pendidikan al-Quran, struktur pengajian dan panduan kemasukan Maahad Tahfiz Alhashimi. Semua kandungan boleh dikemas kini melalui konfigurasi pentadbiran.
+              </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+              <h3 class="text-xs uppercase tracking-[0.22em] text-royalGold font-semibold mb-4">Pautan Pantas</h3>
+              <ul class="space-y-2 text-xs text-warmIvory/80">
+                <li><button type="button" onclick="navigateToSection('utama')" class="hover:text-royalGold transition">Utama — Gerbang Ilmu</button></li>
+                <li><button type="button" onclick="navigateToSection('tentang')" class="hover:text-royalGold transition">Tentang Kami & Sejarah</button></li>
+                <li><button type="button" onclick="navigateToSection('pengajian')" class="hover:text-royalGold transition">Struktur Pengajian</button></li>
+                <li><button type="button" onclick="navigateToSection('kehidupan')" class="hover:text-royalGold transition">Kehidupan Maahad</button></li>
+                <li><button type="button" onclick="navigateToSection('berita')" class="hover:text-royalGold transition">Berita & Pengumuman</button></li>
+                <li><button type="button" onclick="navigateToSection('kemasukan')" class="hover:text-royalGold transition">Maklumat Kemasukan</button></li>
+              </ul>
+            </div>
+
+            <!-- Contact Placeholders -->
+            <div>
+              <h3 class="text-xs uppercase tracking-[0.22em] text-royalGold font-semibold mb-4">Maklumat Perhubungan</h3>
+              <ul class="space-y-2.5 text-xs text-warmIvory/80">
+                <li class="flex items-start gap-2">
+                  <span class="text-royalGold shrink-0">Alamat:</span>
+                  <span>[Masukkan alamat rasmi penuh maahad]</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-royalGold shrink-0">Telefon:</span>
+                  <span>[Masukkan nombor telefon rasmi]</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-royalGold shrink-0">E-mel:</span>
+                  <span>[Masukkan alamat e-mel rasmi]</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-royalGold shrink-0">Media Sosial:</span>
+                  <span>[Pautan rasmi akan dipaparkan apabila dikonfigurasikan]</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-warmIvory/60">
+            <p>© <span id="current-year">2026</span> Maahad Tahfiz Alhashimi (معهد تحفيظ الهاشمي). Hak Cipta Terpelihara.</p>
+            <div class="flex items-center gap-4">
+              <button type="button" onclick="openPrivacyNotice()" class="hover:text-royalGold transition">Notis Privasi</button>
+              <span>•</span>
+              <button type="button" onclick="openConfigInspector()" class="hover:text-royalGold transition">Konfigurasi Kandungan</button>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 5. EDITORIAL DETAIL MODAL / DRAWER                                    -->
+  <!-- ===================================================================== -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-40 flex items-center justify-center p-4 sm:p-6 bg-black/65 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="max-w-6xl mx-auto space-y-12">
+      <!-- Top Header Banner -->
+      <div class="sanctuary-glass rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-royalGold/20 text-royalGold text-[11px] uppercase tracking-widest mb-2">Mod Akses Pantas</span>
+          <h1 class="font-editorial text-2xl sm:text-4xl font-semibold text-warmIvory">MAAHAD TAHFIZ ALHASHIMI</h1>
+          <p dir="rtl" lang="ar" class="font-arabic text-2xl text-royalGold mt-1">معهد تحفيظ الهاشمي</p>
+          <p class="text-sm text-warmIvory/80 mt-2 max-w-2xl">
+            Paparan terus bagi ibu bapa dan pelawat untuk menyemak maklumat institusi, kurikulum, kemudahan, pengumuman dan pendaftaran tanpa melalui animasi skrol 3D.
+          </p>
+        </div>
+        <button type="button" onclick="setAppMode('immersive')" class="btn-royal shrink-0 px-6 py-3 rounded-full bg-royalGold text-emeraldDeep font-semibold text-xs uppercase tracking-widest">
+          Kembali ke Jelajah 3D
+        </button>
+      </div>
+
+      <!-- Quick Access Grid: Institutional Pillars -->
+      <div>
+        <h2 class="font-editorial text-2xl text-warmIvory mb-4">01. Profil & Identiti Institusi</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="quick-pillars-grid"></div>
+      </div>
+
+      <!-- Quick Access Grid: Curriculum -->
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h2 class="font-editorial text-2xl text-warmIvory">02. Struktur Pengajian & Kurikulum</h2>
+          <span class="text-xs text-royalGold">Kategori sementara — boleh disunting mengikut kurikulum rasmi</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="quick-curriculum-grid"></div>
+      </div>
+
+      <!-- Quick Access Grid: Facilities & News -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="sanctuary-glass rounded-2xl p-6">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-editorial text-xl text-warmIvory">03. Kemudahan & Kehidupan Maahad</h2>
+            <span class="text-[11px] text-royalGold border border-royalGold/40 px-2.5 py-0.5 rounded-full">Visualisasi Konsep</span>
+          </div>
+          <div id="quick-facilities-list" class="space-y-2.5"></div>
+        </div>
+
+        <div class="sanctuary-glass rounded-2xl p-6">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-editorial text-xl text-warmIvory">04. Berita & Pengumuman Rasmi</h2>
+            <button type="button" onclick="openNewsGalleryModal()" class="text-xs text-royalGold underline">Buka Galeri Penuh</button>
+          </div>
+          <div id="quick-news-list" class="space-y-3"></div>
+        </div>
+      </div>
+
+      <!-- Quick Access CTA to Admissions -->
+      <div class="sanctuary-glass rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div>
+          <h3 class="font-editorial text-xl sm:text-2xl text-warmIvory">Berminat untuk mendaftarkan anak anda?</h3>
+          <p class="text-xs sm:text-sm text-warmIvory/80">Lihat syarat kemasukan, dokumen diperlukan atau isi borang pertanyaan rasmi.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button type="button" onclick="openAdmissionsModal('syarat')" class="px-5 py-3 rounded-full bg-royalGold text-emeraldDeep font-semibold text-xs uppercase tracking-wider">Maklumat Pendaftaran</button>
+          <button type="button" onclick="openAdmissionsModal('borang')" class="px-5 py-3 rounded-full border border-royalGold text-warmIvory text-xs uppercase tracking-wider">Hubungi Kami</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. EDITORIAL DETAIL MODAL / DRAWER (KEEPS 3D SANCTUARY VISIBLE)      -->
+  <!-- ===================================================================== -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-40 flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="sanctuary-glass w-full max-w-3xl max-h-[86vh] rounded-3xl overflow-hidden flex flex-col shadow-2xl">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-royalGold/25 flex items-center justify-between gap-4 bg-emeraldDeep/80">
+        <div>
+          <span id="modal-subtitle" class="block text-[10px] uppercase tracking-[0.24em] text-royalGold font-semibold">Maklumat Institusi</span>
+          <h3 id="modal-title" class="font-editorial text-xl sm:text-2xl font-semibold text-warmIvory">Tajuk Panel</h3>
+        </div>
+        <button type="button" onclick="closeDetailModal()" class="p-2 rounded-full border border-royalGold/30 text-warmIvory/80 hover:text-royalGold hover:border-royalGold transition" aria-label="Tutup Panel">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <!-- Modal Body -->
+      <div id="modal-body" class="p-6 sm:p-8 overflow-y-auto space-y-5 text-sm text-warmIvory/90 leading-relaxed">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 6. FULLSCREEN IMAGE / CONCEPT LIGHTBOX VIEWER                         -->
+  <!-- ===================================================================== -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8 bg-black/88 backdrop-blur-md" role="dialog" aria-modal="true" aria-label="Paparan Gambar Skrin Penuh">
+    <div class="relative w-full max-w-4xl sanctuary-glass rounded-3xl overflow-hidden">
+      <button type="button" onclick="closeLightbox()" class="absolute top-4 right-4 z-10 p-2.5 rounded-full bg-emeraldDeep/90 border border-royalGold/50 text-warmIvory hover:text-royalGold transition" aria-label="Tutup Paparan Skrin Penuh">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="lightbox-visual" class="w-full h-64 sm:h-96 bg-gradient-to-br from-emeraldDeep via-midnightNavy to-walnutBrown/40 islamic-lattice-bg flex flex-col items-center justify-center p-6 text-center border-b border-royalGold/25">
+        <!-- Rendered conceptual architectural plate or real image when configured -->
+      </div>
+      <div class="p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span id="lightbox-badge" class="px-3 py-1 rounded-full bg-royalGold/20 text-royalGold text-[11px] uppercase tracking-wider">Visualisasi Konsep</span>
+          <span class="text-xs text-warmIvory/60">[Masukkan gambar sebenar melalui konfigurasi]</span>
+        </div>
+        <h3 id="lightbox-title" class="font-editorial text-2xl text-warmIvory mb-2"></h3>
+        <p id="lightbox-desc" class="text-sm text-warmIvory/80 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 12. NON-INTRUSIVE TOAST NOTIFICATION (REPLACES ALL ALERT/CONFIRM)     -->
+  <!-- ===================================================================== -->
+  <div id="toast-banner" class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 sanctuary-glass px-5 py-3 rounded-full text-xs text-warmIvory flex items-center gap-2.5 shadow-xl border border-royalGold/50" role="status" aria-live="polite">
+    <span class="w-2 h-2 rounded-full bg-royalGold"></span>
+    <span id="toast-text">Makluman sistem</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 13. APPLICATION SCRIPT: CENTRAL CONFIG, THREE.JS ENGINE & UI LOGIC    -->
+  <!-- ===================================================================== -->
+  <!-- 7. NON-INTRUSIVE TOAST NOTIFICATION                                   -->
+  <!-- ===================================================================== -->
+  <div id="toast-banner" class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 sanctuary-glass px-5 py-3 rounded-full text-xs text-warmIvory flex items-center gap-2.5 shadow-xl border border-royalGold/50" role="status" aria-live="polite">
+    <span class="w-2 h-2 rounded-full bg-royalGold"></span>
+    <span id="toast-text">Makluman sistem</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. APPLICATION SCRIPT: CENTRAL CONFIG & 2D INTERACTIVE ENGINE         -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * CENTRALIZED EDITABLE INSTITUTIONAL CONFIGURATION (SCHOOL_CONFIG)
+     * =========================================================================
+     */
+    const SCHOOL_CONFIG = {
+      identity: {
+        schoolName: "MAAHAD TAHFIZ ALHASHIMI",
+        arabicName: "معهد تحفيظ الهاشمي",
+        logoPlaceholder: "[Masukkan logo rasmi]",
+        motto: "Ilmu. Hafazan. Akhlak.",
+        tagline: {
+          ms: "Membina Generasi al-Quran, Membentuk Insan Berilmu.",
+          en: "Nurturing the Generation of the Quran, Shaping Knowledgeable Individuals.",
+          ar: "بناء جيل القرآن، وتنشئة الإنسان العالم"
+        },
+        supportingText: {
+          ms: "Menelusuri perjalanan ilmu, hafazan, pembentukan sahsiah dan pendidikan Islam dalam suasana yang tenang, beradab dan terpandu.",
+          en: "Embarking on a journey of sacred knowledge, Quranic memorization, character formation, and holistic Islamic education.",
+          ar: "رحلة في رحاب العلم الشرعي، وحفظ القرآن الكريم، وبناء الشخصية الإسلامية المتوازنة."
+        }
+      },
+
+      pillars: {
+        sejarah: {
+          id: "sejarah",
+          code: "01",
+          title: { ms: "Sejarah Maahad", en: "History of the Maahad", ar: "تاريخ المعهد" },
+          subtitle: { ms: "Latar Belakang & Penubuhan", en: "Background & Establishment", ar: "الخلفية والتأسيس" },
+          content: {
+            ms: [
+              "[Masukkan sejarah sebenar maahad — tarikh penubuhan, pengasas, latar belakang wakaf/inisiatif komuniti, serta perkembangan fasa demi fasa.]",
+              "Ruangan ini disediakan khusus untuk memaparkan catatan sejarah rasmi Maahad Tahfiz Alhashimi secara telus dan sahih kepada ibu bapa, pelajar serta masyarakat."
+            ],
+            en: [
+              "[Insert verified history of the Maahad — founding year, founders, community endowment background, and milestones.]",
+              "This section is reserved for the official historical record of Maahad Tahfiz Alhashimi."
+            ],
+            ar: [
+              "[أدخل التاريخ الرسمي المعتمد للمعهد — سنة التأسيس، المؤسسون، ومراحل التطور.]",
+              "تم تخصيص هذا القسم لعرض السجل التاريخي الموثق لمعهد تحفيظ الهاشمي."
+            ]
+          }
+        },
+        visimisi: {
+          id: "visimisi",
+          code: "02",
+          title: { ms: "Visi dan Misi", en: "Vision and Mission", ar: "الرؤية والرسالة" },
+          subtitle: { ms: "Hala Tuju Pendidikan", en: "Educational Direction", ar: "التوجه التربوي" },
+          content: {
+            ms: [
+              "VISI: [Masukkan kenyataan visi rasmi Maahad Tahfiz Alhashimi — contoh: Menjadi institusi pendidikan tahfiz dan ilmu Islam yang unggul dalam melahirkan generasi berilmu dan berakhlak mulia.]",
+              "MISI: [Masukkan butiran misi rasmi maahad merangkumi pengajaran al-Quran, pemerkasaan adab, serta kecemerlangan sahsiah pelajar.]"
+            ],
+            en: [
+              "VISION: [Insert official vision statement of Maahad Tahfiz Alhashimi.]",
+              "MISSION: [Insert official mission points covering Quranic instruction, character cultivation, and holistic learning.]"
+            ],
+            ar: [
+              "الرؤية: [أدخل نص الرؤية الرسمية لمعهد تحفيظ الهاشمي.]",
+              "الرسالة: [أدخل بنود الرسالة الرسمية للمعهد في تعليم القرآن وبناء الأخلاق.]"
+            ]
+          }
+        },
+        falsafah: {
+          id: "falsafah",
+          code: "03",
+          title: { ms: "Falsafah Pendidikan", en: "Educational Philosophy", ar: "الفلسفة التربوية" },
+          subtitle: { ms: "Keseimbangan Ilmu, Adab & Hafazan", en: "Harmony of Knowledge, Adab & Hifz", ar: "التوازن بين العلم والأدب والحفظ" },
+          content: {
+            ms: [
+              "Pendidikan di Maahad Tahfiz Alhashimi berteraskan kesepaduan antara pemeliharaan al-Quran di dalam dada, kefahaman ilmu syariah yang sahih, serta pembentukan adab sebelum ilmu.",
+              "[Masukkan kenyataan falsafah pendidikan rasmi maahad sekiranya terdapat dokumen dasar kurikulum yang telah dimuktamadkan.]"
+            ],
+            en: [
+              "Education at Maahad Tahfiz Alhashimi centers on harmonizing Quranic memorization, authentic Islamic scholarship, and the cultivation of noble character (adab).",
+              "[Insert finalized institutional educational philosophy statement here.]"
+            ],
+            ar: [
+              "ترتكز التربية في معهد تحفيظ الهاشمي على التكامل بين حفظ القرآن الكريم، والفهم الشرعي الصحيح، وتزكية الأخلاق والآداب.",
+              "[أدخل نص الفلسفة التربوية المعتمدة للمعهد هنا.]"
+            ]
+          }
+        },
+        pentadbiran: {
+          id: "pentadbiran",
+          code: "04",
+          title: { ms: "Pentadbiran", en: "Administration", ar: "الإدارة" },
+          subtitle: { ms: "Struktur Pengurusan & Tadbir Urus", en: "Governance & Leadership Structure", ar: "الهيكل الإداري" },
+          content: {
+            ms: [
+              "Pengetua / Mudir: [Masukkan nama penuh & kelayakan Mudir / Pengetua rasmi]",
+              "Timbalan / Pengurusan Akademik & Hal Ehwal Pelajar: [Masukkan senarai jawatankuasa pentadbiran rasmi maahad]",
+              "Maklumat struktur pentadbiran akan dipaparkan sepenuhnya setelah disahkan oleh pihak lembaga pengelola."
+            ],
+            en: [
+              "Principal / Mudir: [Insert official Principal / Mudir name and credentials]",
+              "Academic & Student Affairs Administration: [Insert official administrative committee details]"
+            ],
+            ar: [
+              "مدير المعهد: [أدخل الاسم الكامل لمدير المعهد المعتمد]",
+              "الهيئة الإدارية وشؤون الطلاب: [أدخل بيانات الهيكل الإداري الرسمي]"
+            ]
+          }
+        },
+        pengajar: {
+          id: "pengajar",
+          code: "05",
+          title: { ms: "Tenaga Pengajar", en: "Faculty & Asatizah", ar: "الهيئة التدريسية" },
+          subtitle: { ms: "Barisan Murabbi & Guru Tahfiz", en: "Quranic Mentors & Educators", ar: "المربون ومعلمو التحفيظ" },
+          content: {
+            ms: [
+              "[Masukkan senarai nama guru tahfiz, guru pengajian Islam dan guru akademik beserta kelayakan/sanad rasmi mereka.]",
+              "Setiap murid dibimbing dalam kumpulan halaqah yang tersusun bagi memastikan mutu bacaan, kelancaran hafazan serta kebajikan sahsiah sentiasa dipantau."
+            ],
+            en: [
+              "[Insert verified roster of Huffaz instructors, Islamic studies teachers, and academic educators.]",
+              "Students are guided in structured halaqah circles to ensure recitation accuracy, memorization retention, and personal mentorship."
+            ],
+            ar: [
+              "[أدخل قائمة معلمي التحفيظ والعلوم الشرعية والمواد الأكاديمية المعتمدين.]",
+              "يُوجَّه الطلاب ضمن حلقات منظمة لضمان إتقان التلاوة وجودة الحفظ والرعاية التربوية."
+            ]
+          }
+        }
+      },
+
+      curriculum: [
+        {
+          num: "01",
+          title: { ms: "Hafazan al-Quran", en: "Quranic Memorization (Hifz)", ar: "حفظ القرآن الكريم" },
+          summary: {
+            ms: "Bimbingan hafazan al-Quran secara berperingkat melalui sistem talaqqi, musyafahah, sabaq, sabqi dan manzil mengikut kemampuan pelajar.",
+            en: "Structured Quranic memorization through traditional talaqqi, mushafahah, new memorization, and systematic revision.",
+            ar: "حفظ القرآن الكريم بالتدرج عبر التلقي والمشافهة والمراجعة المنظمة وفق قدرات الطالب."
+          },
+          editableNote: "[Sila kemas kini sukatan & jadual harian hafazan rasmi maahad]"
+        },
+        {
+          num: "02",
+          title: { ms: "Tajwid dan Tilawah", en: "Tajwid & Recitation", ar: "التجويد والتلاوة" },
+          summary: {
+            ms: "Pemantapan makhraj huruf, sifat huruf, hukum tajwid serta kelancaran bacaan bertajwid sebelum dan semasa proses hafazan.",
+            en: "Mastery of articulation points, Tajwid rules, and fluent melodic recitation prior to and throughout memorization.",
+            ar: "إتقان مخارج الحروف وصفاتها وأحكام التجويد وحسن التلاوة قبل الحفظ وأثناءه."
+          },
+          editableNote: "[Sila masukkan rujukan kitab tajwid & kaedah penilaian tilawah]"
+        },
+        {
+          num: "03",
+          title: { ms: "Pengajian Islam", en: "Islamic Studies", ar: "العلوم الشرعية" },
+          summary: {
+            ms: "Pengajian asas fardu ain merangkumi Akidah, Feqah ibadah harian, Sirah Nabawiyyah, Hadis pilihan dan Akhlak Islamiah.",
+            en: "Foundational Islamic sciences encompassing Aqidah, Fiqh of daily worship, Prophetic Seerah, Hadith, and Islamic Ethics.",
+            ar: "دراسة العلوم الشرعية الأساسية من العقيدة والفقه والسيرة النبوية والحديث والأخلاق الإسلامية."
+          },
+          editableNote: "[Sila senaraikan kitab & subjek pengajian Islam mengikut tahap]"
+        },
+        {
+          num: "04",
+          title: { ms: "Bahasa Arab", en: "Arabic Language", ar: "اللغة العربية" },
+          summary: {
+            ms: "Penguasaan kosa kata al-Quran, asas nahu dan sorof serta kemahiran memahami teks Arab bagi menyokong penghayatan ayat-ayat suci.",
+            en: "Building Quranic vocabulary, foundational grammar, and comprehension skills to deepen understanding of the Holy Quran.",
+            ar: "تنمية المفردات القرآنية وقواعد النحو والصرف ومهارات الفهم لتعزيز تدبر آيات القرآن."
+          },
+          editableNote: "[Sila masukkan modul pembelajaran Bahasa Arab yang digunakan]"
+        },
+        {
+          num: "05",
+          title: { ms: "Pendidikan Akademik", en: "Academic Education", ar: "التعليم الأكاديمي" },
+          summary: {
+            ms: "Integrasi subjek akademik teras selaras dengan keperluan pendidikan semasa agar pelajar bersedia menghadapi laluan pengajian lanjutan.",
+            en: "Integration of core academic subjects aligned with contemporary educational pathways for balanced intellectual growth.",
+            ar: "دمج المواد الأكاديمية الأساسية بما يواكب المتطلبات التعليمية المعاصرة."
+          },
+          editableNote: "[Sila masukkan aliran akademik / peperiksaan rasmi jika ditawarkan]"
+        },
+        {
+          num: "06",
+          title: { ms: "Pembentukan Sahsiah", en: "Character & Tarbiyah", ar: "بناء الشخصية والتربية" },
+          summary: {
+            ms: "Penghayatan adab penuntut ilmu, solat berjemaah, disiplin kehidupan berasrama, kepimpinan serta khidmat masyarakat.",
+            en: "Cultivating student etiquette (adab), congregational prayer, residential discipline, leadership, and community service.",
+            ar: "ترسيخ آداب طالب العلم، وصلاة الجماعة، والانضباط، والقيادة، وخدمة المجتمع."
+          },
+          editableNote: "[Sila masukkan program tarbiah mingguan & aktiviti kepimpinan]"
+        }
+      ],
+
+      journeyStages: [
+        {
+          step: "Tahap 01",
+          title: "Asas Pembelajaran",
+          desc: "Penilaian tahap bacaan al-Quran, pemurnian makhraj huruf, adab harian dan penyesuaian diri dengan rutin maahad."
+        },
+        {
+          step: "Tahap 02",
+          title: "Pengukuhan Ilmu",
+          desc: "Memantapkan kelancaran tilawah bertajwid, asas fardu ain serta disiplin jadual pengulangan harian."
+        },
+        {
+          step: "Tahap 03",
+          title: "Pembinaan Hafazan",
+          desc: "Pelaksanaan hafazan baharu secara konsisten bersama murabbi halaqah dengan pemantauan kualiti bacaan."
+        },
+        {
+          step: "Tahap 04",
+          title: "Penghayatan al-Quran",
+          desc: "Pengukuhan murajaah jangka panjang, penguasaan bahasa Arab asas dan kefahaman makna ayat-ayat al-Quran."
+        },
+        {
+          step: "Tahap 05",
+          title: "Pembentukan Sahsiah",
+          desc: "Menyerlahkan akhlak al-Quran dalam kehidupan seharian, kepimpinan beradab dan persediaan melangkah ke peringkat seterusnya."
+        }
+      ],
+
+      facilities: [
+        {
+          id: "bilik-darjah",
+          name: "Bilik Darjah & Halaqah",
+          tag: "Visualisasi Konsep",
+          photoPlaceholder: "[Masukkan gambar sebenar bilik darjah]",
+          desc: "Ruang pembelajaran yang kondusif, pencahayaan semula jadi yang baik dan susun atur halaqah yang memudahkan interaksi antara guru dan pelajar."
+        },
+        {
+          id: "surau",
+          name: "Surau & Dewan Solat",
+          tag: "Visualisasi Konsep",
+          photoPlaceholder: "[Masukkan gambar sebenar surau maahad]",
+          desc: "Nadi kerohanian maahad bagi solat fardu berjemaah, qiamullail, tazkirah harian dan majlis bacaan al-Quran."
+        },
+        {
+          id: "perpustakaan",
+          name: "Perpustakaan & Sudut Turath",
+          tag: "Visualisasi Konsep",
+          photoPlaceholder: "[Masukkan gambar sebenar perpustakaan]",
+          desc: "Koleksi kitab tafsir, hadis, rujukan bahasa Arab serta bahan bacaan akademik dalam suasana yang tenang."
+        },
+        {
+          id: "asrama",
+          name: "Asrama Pelajar",
+          tag: "Visualisasi Konsep",
+          photoPlaceholder: "[Masukkan gambar sebenar asrama]",
+          desc: "Penginapan pelajar yang bersih, teratur dan dipantau oleh warden bertugas bagi memupuk kemandirian dan ukhuwah."
+        },
+        {
+          id: "dewan-makan",
+          name: "Dewan Makan",
+          tag: "Visualisasi Konsep",
+          photoPlaceholder: "[Masukkan gambar sebenar dewan makan]",
+          desc: "Penyediaan sajian harian yang bersih dan berkhasiat bagi menyokong kecergasan fizikal dan tumpuan hafazan pelajar."
+        },
+        {
+          id: "aktiviti-kokurikulum",
+          name: "Aktiviti Pelajar & Kokurikulum",
+          tag: "Visualisasi Konsep",
+          photoPlaceholder: "[Masukkan gambar sebenar aktiviti kokurikulum]",
+          desc: "Aktiviti riadah sunnah, sukan berpasukan, pidato, khat dan khidmat komuniti bagi membentuk pelajar yang cergas dan berkeyakinan."
+        }
+      ],
+
+      newsAndGallery: [
+        {
+          category: "Pengumuman Rasmi",
+          date: "[Tarikh Rasmi]",
+          title: "Kemaskini Maklumat Pengambilan & Sesi Taklimat Ibu Bapa",
+          summary: "[Masukkan pengumuman rasmi terkini berkaitan tarikh pendaftaran, sesi temu duga atau hari terbuka Maahad Tahfiz Alhashimi.]"
+        },
+        {
+          category: "Program Maahad",
+          date: "[Tarikh Program]",
+          title: "Program Pengukuhan Hafazan & Kem Pemantapan Sahsiah",
+          summary: "[Masukkan ringkasan program dalaman maahad seperti daurah al-Quran, kem ibadah atau bengkel tajwid.]"
+        },
+        {
+          category: "Aktiviti Semasa",
+          date: "[Tarikh Aktiviti]",
+          title: "Gotong-Royong Perdana & Khidmat Komuniti Setempat",
+          summary: "[Masukkan laporan ringkas aktiviti pelajar bersama warga pendidik dan komuniti sekitar.]"
+        },
+        {
+          category: "Pencapaian Hafazan",
+          date: "[Sesi Pengajian]",
+          title: "Rekod Khatam & Pencapaian Hafazan Pelajar (Templat Rasmi)",
+          summary: "[Ruangan ini disediakan untuk mengiktiraf pelajar yang menamatkan hafazan 30 juzuk secara sahih setelah disahkan oleh pihak maahad.]"
+        },
+        {
+          category: "Pencapaian Pelajar",
+          date: "[Sesi Pengajian]",
+          title: "Penyertaan Majlis Tilawah, Hafazan & Ko-Akademik",
+          summary: "[Masukkan rekod penyertaan atau pencapaian rasmi pelajar apabila tersedia. Tiada statistik contoh dipaparkan.]"
+        },
+        {
+          category: "Berita Terkini",
+          date: "[Tarikh Berita]",
+          title: "Pembangunan Prasarana & Dana Wakaf Pendidikan",
+          summary: "[Masukkan perkembangan terkini fasiliti maahad atau saluran sumbangan rasmi yang disahkan.]"
+        }
+      ],
+
+      admissions: {
+        syarat: {
+          label: "Syarat Kemasukan",
+          title: "Syarat Umum Kemasukan Pelajar",
+          items: [
+            "Terbuka kepada pelajar beragama Islam yang berminat mendalami hafazan al-Quran dan pengajian Islam.",
+            "Mampu membaca al-Quran pada tahap asas (penilaian bacaan akan dijalankan semasa sesi temu duga).",
+            "Sihat tubuh badan dan bersedia mematuhi peraturan serta disiplin kehidupan di maahad.",
+            "[Masukkan had umur rasmi, jantina pengambilan (lelaki/perempuan) dan syarat khusus maahad]."
+          ]
+        },
+        proses: {
+          label: "Proses Permohonan",
+          title: "Langkah-Langkah Permohonan",
+          items: [
+            "Langkah 1: Lengkapkan borang permohonan rasmi atau hubungi pejabat pentadbiran maahad.",
+            "Langkah 2: Hadir ke sesi penilaian bacaan al-Quran dan temu duga bersama ibu bapa / penjaga.",
+            "Langkah 3: Terima surat tawaran rasmi daripada pihak pentadbiran Maahad Tahfiz Alhashimi.",
+            "Langkah 4: Sahkan penerimaan tawaran dan lengkapkan pendaftaran pada tarikh yang ditetapkan."
+          ]
+        },
+        dokumen: {
+          label: "Dokumen Diperlukan",
+          title: "Senarai Semak Dokumen Pendaftaran",
+          items: [
+            "Salinan Sijil Kelahiran dan MyKad / MyKid bakal pelajar.",
+            "Salinan MyKad ibu bapa atau penjaga yang sah.",
+            "Salinan rekod persekolahan / laporan kesihatan terkini (jika berkaitan).",
+            "Gambar berukuran pasport terkini mengikut ketetapan pejabat pendaftaran.",
+            "[Masukkan senarai dokumen tambahan yang ditetapkan oleh pihak maahad]."
+          ]
+        },
+        yuran: {
+          label: "Maklumat Yuran",
+          title: "Struktur Yuran Pengajian & Asrama",
+          items: [
+            "[Masukkan maklumat pendaftaran dan jadual yuran bulanan / tahunan rasmi maahad].",
+            "Maklumat berkaitan yuran pendaftaran, yuran pengajian, makan minum serta keperluan asrama akan dikemas kini secara terperinci di sini.",
+            "Sebarang pertanyaan berkaitan bantuan kewangan atau tajaan pelajar boleh dirujuk terus kepada pejabat pentadbiran."
+          ]
+        },
+        tarikh: {
+          label: "Tarikh Pengambilan",
+          title: "Takwim & Sesi Pengambilan",
+          items: [
+            "Sesi Pengambilan Utama: [Masukkan bulan / tahun sesi pengambilan rasmi].",
+            "Tarikh Tutup Permohonan: [Masukkan tarikh tutup rasmi].",
+            "Sesi Temu Duga & Ujian Kelayakan: [Masukkan tarikh atau makluman jadual temu duga]."
+          ]
+        },
+        faq: {
+          label: "Soalan Lazim",
+          title: "Soalan Lazim Ibu Bapa (FAQ)",
+          items: [
+            "S: Adakah pelajar perlu menghafaz beberapa juzuk sebelum memohon? — J: [Masukkan dasar kemasukan rasmi maahad mengenai tahap bacaan awal pelajar].",
+            "S: Adakah pengajian akademik turut disediakan? — J: [Masukkan penerangan rasmi integrasi akademik di maahad].",
+            "S: Bilakah ibu bapa dibenarkan melawat pelajar? — J: [Masukkan jadual lawatan dan cuti rasmi pelajar]."
+          ]
+        }
+      },
+
+      contact: {
+        whatsappNumber: "",
+        phoneDisplay: "[Masukkan nombor telefon rasmi]",
+        emailDisplay: "[Masukkan alamat e-mel rasmi]",
+        addressDisplay: "[Masukkan alamat rasmi penuh maahad]"
+      }
+    };
+
+    /**
+     * =========================================================================
+     * APPLICATION STATE & TRANSLATION DICTIONARY
+     * =========================================================================
+     */
+    const APP_STATE = {
+      lang: "ms",
+      isNight: false,
+      isAudioPlaying: false,
+      activePillarKey: "sejarah",
+      activeJourneyStage: 0,
+      activeFacilityIdx: 0,
+      activeAdmissionsTab: "syarat",
+      activeNewsFilter: "Semua"
+    };
+
+    const UI_STRINGS = {
+      ms: {
+        scene1Badge: "Bab 01 • Gerbang Ilmu al-Quran",
+        ctaExplore: "TEROKAI MAAHAD",
+        ctaAdmissions: "MAKLUMAT KEMASUKAN",
+        dayLabel: "Cahaya Pagi",
+        nightLabel: "Suasana Malam"
+      },
+      en: {
+        scene1Badge: "Chapter 01 • Portal of Quranic Knowledge",
+        ctaExplore: "EXPLORE MAAHAD",
+        ctaAdmissions: "ADMISSIONS INFO",
+        dayLabel: "Morning Light",
+        nightLabel: "Night Sanctuary"
+      },
+      ar: {
+        scene1Badge: "الفصل الأول • بوابة العلم القرآني",
+        ctaExplore: "استكشف المعهد",
+        ctaAdmissions: "معلومات القبول",
+        dayLabel: "إشراقة الصباح",
+        nightLabel: "سكون الليل"
+      }
+    };
+
+    /**
+     * =========================================================================
+     * PRELOADER ORCHESTRATION
+     * =========================================================================
+     */
+    let preloaderDismissed = false;
+    function dismissPreloader() {
+      if (preloaderDismissed) return;
+      preloaderDismissed = true;
+      const preloader = document.getElementById("preloader");
+      if (!preloader) return;
+      preloader.style.opacity = "0";
+      setTimeout(() => {
+        preloader.style.display = "none";
+      }, 650);
+    }
+
+    (function initPreloader() {
+      const bar = document.getElementById("preloader-bar");
+      const pct = document.getElementById("preloader-percent");
+      const skipBtn = document.getElementById("skip-preloader-btn");
+      if (skipBtn) skipBtn.addEventListener("click", dismissPreloader);
+
+      let progress = 0;
+      const timer = setInterval(() => {
+        progress += Math.floor(Math.random() * 22) + 18;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(timer);
+          if (bar) bar.style.width = "100%";
+          if (pct) pct.textContent = "100%";
+          setTimeout(dismissPreloader, 300);
+        } else {
+          if (bar) bar.style.width = progress + "%";
+          if (pct) pct.textContent = progress + "%";
+        }
+      }, 140);
+    })();
+
+    /**
+     * =========================================================================
+     * SCROLL PROGRESS & SMOOTH SECTION NAVIGATION
+     * =========================================================================
+     */
+    function onPageScroll() {
+      const globalBar = document.getElementById("global-scroll-progress");
+      if (globalBar) {
+        const docMax = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const docPct = Math.min(100, (window.scrollY / docMax) * 100);
+        globalBar.style.width = `${docPct}%`;
+      }
+
+      const sectionIds = [
+        { key: "utama", id: "section-utama" },
+        { key: "tentang", id: "section-tentang" },
+        { key: "pengajian", id: "section-pengajian" },
+        { key: "kehidupan", id: "section-kehidupan" },
+        { key: "berita", id: "section-berita" },
+        { key: "kemasukan", id: "section-kemasukan-full" },
+        { key: "hubungi", id: "section-hubungi-full" }
+      ];
+
+      let activeKey = "utama";
+      const offset = 180;
+      for (const item of sectionIds) {
+        const el = document.getElementById(item.id);
+        if (el && el.getBoundingClientRect().top <= offset) {
+          activeKey = item.key;
+        }
+      }
+      highlightNavLink(activeKey);
+    }
+
+    function highlightNavLink(key) {
+      document.querySelectorAll(".nav-item").forEach((btn) => {
+        if (btn.dataset.nav === key) {
+          btn.classList.add("text-royalGold", "bg-royalGold/10");
+          btn.classList.remove("text-warmIvory/80");
+        } else {
+          btn.classList.remove("text-royalGold", "bg-royalGold/10");
+          btn.classList.add("text-warmIvory/80");
+        }
+      });
+    }
+
+    function navigateToSection(sectionKey) {
+      highlightNavLink(sectionKey);
+      const idMap = {
+        utama: "section-utama",
+        tentang: "section-tentang",
+        pengajian: "section-pengajian",
+        kehidupan: "section-kehidupan",
+        berita: "section-berita",
+        kemasukan: "section-kemasukan-full",
+        hubungi: "section-hubungi-full"
+      };
+      const target = document.getElementById(idMap[sectionKey] || "section-utama");
+      if (target) {
+        const top = target.getBoundingClientRect().top + window.scrollY - 82;
+        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      }
+    }
+
+    /**
+     * =========================================================================
+     * DAY / NIGHT ATMOSPHERE, AMBIENT AUDIO & LANGUAGE SWITCHER
+     * =========================================================================
+     */
+    function toggleDayNight() {
+      APP_STATE.isNight = !APP_STATE.isNight;
+      document.body.classList.toggle("night-theme", APP_STATE.isNight);
+      const label = document.getElementById("label-lighting");
+      if (label) {
+        label.textContent = APP_STATE.isNight
+          ? UI_STRINGS[APP_STATE.lang].nightLabel
+          : UI_STRINGS[APP_STATE.lang].dayLabel;
+      }
+      showToast(APP_STATE.isNight ? "Suasana ditukar kepada Malam Tenang." : "Suasana ditukar kepada Cahaya Pagi.");
+    }
+
+    let audioCtx = null;
+    let ambientGain = null;
+    function toggleAmbientAudio() {
+      const iconOff = document.getElementById("icon-audio-off");
+      const iconOn = document.getElementById("icon-audio-on");
+
+      if (!APP_STATE.isAudioPlaying) {
+        try {
+          if (!audioCtx) {
+            const AudioContext = window.AudioContext || window.webkitAudioContext;
+            audioCtx = new AudioContext();
+            ambientGain = audioCtx.createGain();
+            ambientGain.gain.value = 0.04;
+            ambientGain.connect(audioCtx.destination);
+
+            [146.83, 220.0, 369.99].forEach((freq) => {
+              const osc = audioCtx.createOscillator();
+              osc.type = "sine";
+              osc.frequency.value = freq;
+              osc.connect(ambientGain);
+              osc.start();
+            });
+          }
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          ambientGain.gain.setTargetAtTime(0.04, audioCtx.currentTime, 0.5);
+          APP_STATE.isAudioPlaying = true;
+          iconOff?.classList.add("hidden");
+          iconOn?.classList.remove("hidden");
+          showToast("Audio suasana tenang diaktifkan.");
+        } catch (e) {
+          showToast("Audio tidak disokong pada pelayar ini.");
+        }
+      } else {
+        if (audioCtx && ambientGain) {
+          ambientGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.3);
+        }
+        APP_STATE.isAudioPlaying = false;
+        iconOn?.classList.add("hidden");
+        iconOff?.classList.remove("hidden");
+        showToast("Audio suasana disenyapkan.");
+      }
+    }
+
+    function setLanguage(lang) {
+      APP_STATE.lang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        if (btn.dataset.lang === lang) {
+          btn.classList.add("bg-royalGold/25", "text-royalGold", "font-semibold");
+          btn.classList.remove("text-warmIvory/70");
+        } else {
+          btn.classList.remove("bg-royalGold/25", "text-royalGold", "font-semibold");
+          btn.classList.add("text-warmIvory/70");
+        }
+      });
+
+      const dict = UI_STRINGS[lang] || UI_STRINGS.ms;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.dataset.i18n;
+        if (key === "heroTagline") el.textContent = `“${SCHOOL_CONFIG.identity.tagline[lang] || SCHOOL_CONFIG.identity.tagline.ms}”`;
+        else if (key === "heroSupport") el.textContent = SCHOOL_CONFIG.identity.supportingText[lang] || SCHOOL_CONFIG.identity.supportingText.ms;
+        else if (dict[key]) el.textContent = dict[key];
+      });
+
+      renderDynamicSections();
+    }
+
+    function toggleMobileMenu(forceState) {
+      const drawer = document.getElementById("mobile-drawer");
+      const toggle = document.getElementById("mobile-menu-toggle");
+      if (!drawer) return;
+      const shouldOpen = typeof forceState === "boolean" ? forceState : drawer.classList.contains("hidden");
+      drawer.classList.toggle("hidden", !shouldOpen);
+      if (toggle) toggle.setAttribute("aria-expanded", String(shouldOpen));
+    }
+
+    /**
+     * =========================================================================
+     * DYNAMIC 2D INTERACTIVE SECTIONS (ABOUT FOLIO, CURRICULUM, MAP, GALLERY)
+     * =========================================================================
+     */
+    function selectAboutPillar(pillarKey) {
+      APP_STATE.activePillarKey = pillarKey;
+      const lang = APP_STATE.lang;
+      const tabsEl = document.getElementById("about-pillar-tabs");
+      const readerEl = document.getElementById("about-folio-reader");
+
+      if (tabsEl) {
+        tabsEl.innerHTML = Object.values(SCHOOL_CONFIG.pillars).map((p) => {
+          const isActive = p.id === pillarKey;
+          return `
+            <button type="button" onclick="selectAboutPillar('${p.id}')"
+              class="w-full p-4 rounded-2xl text-start transition flex items-center justify-between gap-3 border ${isActive ? "bg-royalGold text-emeraldDeep border-royalGold font-semibold shadow-lg" : "sanctuary-glass text-warmIvory/85 border-royalGold/25 hover:border-royalGold/60"}">
+              <div>
+                <span class="block text-[10px] uppercase tracking-widest ${isActive ? "text-emeraldDeep/80" : "text-royalGold"}">${p.code} • ${p.subtitle[lang] || p.subtitle.ms}</span>
+                <span class="font-editorial text-lg">${p.title[lang] || p.title.ms}</span>
+              </div>
+              <span class="text-sm">→</span>
+            </button>
+          `;
+        }).join("");
+      }
+
+      const item = SCHOOL_CONFIG.pillars[pillarKey];
+      if (readerEl && item) {
+        const paragraphs = item.content[lang] || item.content.ms;
+        readerEl.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-royalGold/25">
+            <div>
+              <span class="text-xs uppercase tracking-[0.22em] text-royalGold font-semibold">Bahagian ${item.code} • ${item.subtitle[lang] || item.subtitle.ms}</span>
+              <h3 class="font-editorial text-2xl sm:text-3xl text-warmIvory mt-1">${item.title[lang] || item.title.ms}</h3>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-royalGold/15 text-royalGold text-[11px]">Boleh Disunting</span>
+          </div>
+          <div class="space-y-4 text-sm sm:text-base text-warmIvory/90 leading-relaxed">
+            ${paragraphs.map((p) => `<p>${p}</p>`).join("")}
+          </div>
+        `;
+      }
+    }
+
+    function selectJourneyStage(idx) {
+      APP_STATE.activeJourneyStage = idx;
+      const btnContainer = document.getElementById("journey-stage-buttons");
+      const detailEl = document.getElementById("journey-stage-detail");
+
+      if (btnContainer) {
+        btnContainer.innerHTML = SCHOOL_CONFIG.journeyStages.map((st, i) => `
+          <button type="button" onclick="selectJourneyStage(${i})"
+            class="p-3 rounded-xl text-start border transition ${i === idx ? "bg-royalGold text-emeraldDeep border-royalGold font-semibold" : "bg-midnightNavy/75 text-warmIvory/80 border-royalGold/25 hover:border-royalGold"}">
+            <span class="block text-[10px] uppercase tracking-wider ${i === idx ? "text-emeraldDeep/80" : "text-royalGold"}">${st.step}</span>
+            <span class="text-xs sm:text-sm">${st.title}</span>
+          </button>
+        `).join("");
+      }
+
+      const stage = SCHOOL_CONFIG.journeyStages[idx];
+      if (detailEl && stage) {
+        detailEl.innerHTML = `
+          <div class="flex items-center gap-2.5 mb-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-royalGold/20 text-royalGold text-xs font-semibold">${stage.step}</span>
+            <h4 class="font-editorial text-xl text-warmIvory">${stage.title}</h4>
+          </div>
+          <p class="text-sm text-warmIvory/85 leading-relaxed">${stage.desc}</p>
+        `;
+      }
+    }
+
+    function selectFacilityZone(idx) {
+      APP_STATE.activeFacilityIdx = idx;
+      document.querySelectorAll(".map-zone").forEach((el) => {
+        el.classList.toggle("active", Number(el.dataset.facIdx) === idx);
+      });
+
+      const fac = SCHOOL_CONFIG.facilities[idx];
+      const spotlight = document.getElementById("facility-spotlight-card");
+      if (spotlight && fac) {
+        spotlight.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-royalGold/20 text-royalGold text-[11px] uppercase tracking-wider">${fac.tag}</span>
+              <span class="text-xs text-warmIvory/60">Zon 0${idx + 1}</span>
+            </div>
+            <div class="h-40 rounded-2xl bg-gradient-to-br from-emeraldMid via-midnightNavy to-walnutBrown/40 islamic-lattice-bg border border-royalGold/25 flex flex-col items-center justify-center p-4 text-center">
+              <svg viewBox="0 0 60 60" class="w-10 h-10 text-royalGold mb-2" fill="none" stroke="currentColor" stroke-width="1.4">
+                <polygon points="30,4 38,22 56,30 38,38 30,56 22,38 4,30 22,22" />
+                <circle cx="30" cy="30" r="8" />
+              </svg>
+              <span class="text-xs text-warmIvory/80">${fac.photoPlaceholder}</span>
+            </div>
+            <div>
+              <h3 class="font-editorial text-2xl text-warmIvory mb-2">${fac.name}</h3>
+              <p class="text-sm text-warmIvory/85 leading-relaxed">${fac.desc}</p>
+            </div>
+          </div>
+          <div class="pt-5 mt-5 border-t border-royalGold/20">
+            <button type="button" onclick="openFacilityLightbox(${idx})" class="w-full py-2.5 px-4 rounded-full bg-royalGold text-emeraldDeep font-semibold text-xs uppercase tracking-wider hover:bg-royalGoldLight transition">
+              Buka Paparan Skrin Penuh
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function filterInlineNews(category = "Semua") {
+      APP_STATE.activeNewsFilter = category;
+      const categories = ["Semua", "Pengumuman Rasmi", "Program Maahad", "Aktiviti Semasa", "Pencapaian Hafazan", "Pencapaian Pelajar", "Berita Terkini"];
+
+      const filterBar = document.getElementById("inline-news-filters");
+      if (filterBar) {
+        filterBar.innerHTML = categories.map((cat) => `
+          <button type="button" onclick="filterInlineNews('${cat}')"
+            class="px-3.5 py-1.5 rounded-full text-xs transition ${cat === category ? "bg-royalGold text-emeraldDeep font-semibold" : "sanctuary-glass text-warmIvory/80 hover:border-royalGold"}">
+            ${cat}
+          </button>
+        `).join("");
+      }
+
+      const items = category === "Semua"
+        ? SCHOOL_CONFIG.newsAndGallery
+        : SCHOOL_CONFIG.newsAndGallery.filter((n) => n.category === category);
+
+      const grid = document.getElementById("inline-news-grid");
+      if (grid) {
+        grid.innerHTML = items.map((item) => `
+          <article class="sanctuary-glass rounded-2xl p-6 flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="text-royalGold font-semibold uppercase tracking-wider">${item.category}</span>
+                <span class="text-warmIvory/60">${item.date}</span>
+              </div>
+              <h3 class="font-editorial text-xl text-warmIvory leading-snug">${item.title}</h3>
+              <p class="text-xs sm:text-sm text-warmIvory/80 leading-relaxed">${item.summary}</p>
+            </div>
+            <div class="pt-3 border-t border-royalGold/15 text-[11px] text-royalGold/80">
+              Templat Pameran Rasmi Maahad
+            </div>
+          </article>
+        `).join("");
+      }
+    }
+
+    function renderDynamicSections() {
+      const lang = APP_STATE.lang;
+
+      // About Pillars
+      selectAboutPillar(APP_STATE.activePillarKey);
+
+      // 6 Curriculum Cards
+      const currGrid = document.getElementById("curriculum-cards-grid");
+      if (currGrid) {
+        currGrid.innerHTML = SCHOOL_CONFIG.curriculum.map((c) => `
+          <div class="sanctuary-glass rounded-2xl p-6 flex flex-col justify-between space-y-3">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-royalGold/15 text-royalGold text-xs font-semibold mb-2">Bidang ${c.num}</span>
+              <h3 class="font-editorial text-xl text-warmIvory mb-2">${c.title[lang] || c.title.ms}</h3>
+              <p class="text-xs sm:text-sm text-warmIvory/85 leading-relaxed">${c.summary[lang] || c.summary.ms}</p>
+            </div>
+            <p class="pt-3 border-t border-royalGold/15 text-[11px] text-royalGold/85 italic">${c.editableNote}</p>
+          </div>
+        `).join("");
+      }
+
+      // 5-Stage Journey Timeline
+      selectJourneyStage(APP_STATE.activeJourneyStage);
+
+      // Facility Blueprint Spotlight & Grid
+      selectFacilityZone(APP_STATE.activeFacilityIdx);
+      const facGrid = document.getElementById("facilities-grid");
+      if (facGrid) {
+        facGrid.innerHTML = SCHOOL_CONFIG.facilities.map((fac, idx) => `
+          <div class="sanctuary-glass rounded-2xl p-5 flex flex-col justify-between space-y-3">
+            <div>
+              <div class="flex items-center justify-between text-[11px] text-royalGold mb-1">
+                <span>0${idx + 1}</span>
+                <span>${fac.tag}</span>
+              </div>
+              <h3 class="font-editorial text-lg text-warmIvory mb-1.5">${fac.name}</h3>
+              <p class="text-xs text-warmIvory/80 leading-relaxed">${fac.desc}</p>
+            </div>
+            <button type="button" onclick="openFacilityLightbox(${idx})" class="text-xs text-royalGold hover:underline text-start pt-1">
+              Lihat Paparan Konsep →
+            </button>
+          </div>
+        `).join("");
+      }
+
+      // Inline News Exhibition
+      filterInlineNews(APP_STATE.activeNewsFilter);
+
+      // Admissions Tabs
+      const tabContainer = document.getElementById("admissions-tab-buttons");
+      if (tabContainer) {
+        tabContainer.innerHTML = Object.entries(SCHOOL_CONFIG.admissions).map(([key, val]) => `
+          <button type="button" data-admtab="${key}" onclick="selectAdmissionsTab('${key}')"
+            class="adm-tab-btn px-3.5 py-2 rounded-full text-xs font-medium transition ${key === APP_STATE.activeAdmissionsTab ? "bg-royalGold text-emeraldDeep font-semibold" : "bg-midnightNavy/70 text-warmIvory/80 border border-royalGold/25 hover:border-royalGold"}">
+            ${val.label}
+          </button>
+        `).join("");
+      }
+      selectAdmissionsTab(APP_STATE.activeAdmissionsTab);
+    }
+
+    /**
+     * =========================================================================
+     * MODALS, LIGHTBOX, ADMISSIONS TABS & ENQUIRY FORM VALIDATION
+     * =========================================================================
+     */
+    function openDetailModal(subtitle, title, bodyHTML) {
+      document.getElementById("modal-subtitle").textContent = subtitle;
+      document.getElementById("modal-title").textContent = title;
+      document.getElementById("modal-body").innerHTML = bodyHTML;
+      document.getElementById("detail-modal").classList.remove("hidden");
+    }
+
+    function closeDetailModal() {
+      document.getElementById("detail-modal").classList.add("hidden");
+    }
+
+    function openFacilityLightbox(idx) {
+      const fac = SCHOOL_CONFIG.facilities[idx];
+      if (!fac) return;
+      document.getElementById("lightbox-badge").textContent = fac.tag;
+      document.getElementById("lightbox-title").textContent = fac.name;
+      document.getElementById("lightbox-desc").textContent = fac.desc;
+      document.getElementById("lightbox-visual").innerHTML = `
+        <svg viewBox="0 0 80 80" class="w-16 h-16 text-royalGold mb-3 opacity-85" fill="none" stroke="currentColor" stroke-width="1.3">
+          <polygon points="40,6 50,30 74,40 50,50 40,74 30,50 6,40 30,30" />
+          <circle cx="40" cy="40" r="12" />
+        </svg>
+        <p class="font-editorial text-xl text-warmIvory">${fac.name}</p>
+        <p class="text-xs text-royalGold mt-1">${fac.photoPlaceholder}</p>
+      `;
+      document.getElementById("lightbox-modal").classList.remove("hidden");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+    }
+
+    function openPrivacyNotice() {
+      openDetailModal(
+        "Dasar Privasi & Perlindungan Data",
+        "Notis Privasi Pelawat",
+        `<p>Sebarang maklumat peribadi yang dimasukkan ke dalam borang pertanyaan di laman web ini diproses secara setempat pada pelayar anda bagi tujuan demonstrasi sahaja dan tidak dihantar atau disimpan di mana-mana pelayan luar tanpa kebenaran serta konfigurasi rasmi pihak Maahad Tahfiz Alhashimi.</p>`
+      );
+    }
+
+    function openConfigInspector() {
+      openDetailModal(
+        "Pengurusan Kandungan Berpusat",
+        "Struktur Konfigurasi SCHOOL_CONFIG",
+        `<p class="text-xs text-warmIvory/80">Pentadbir laman boleh mengemas kini nama rasmi, teks Arab, sejarah, visi &amp; misi, senarai pengajar, struktur kurikulum, gambar kampus, berita, yuran dan nombor WhatsApp terus melalui objek <code>SCHOOL_CONFIG</code>.</p>
+         <pre class="p-4 rounded-xl bg-midnightNavy text-[11px] text-royalGoldLight overflow-x-auto border border-royalGold/25">${JSON.stringify(SCHOOL_CONFIG.identity, null, 2)}</pre>`
+      );
+    }
+
+    function selectAdmissionsTab(tabKey) {
+      APP_STATE.activeAdmissionsTab = tabKey;
+      const data = SCHOOL_CONFIG.admissions[tabKey];
+      if (!data) return;
+
+      document.querySelectorAll(".adm-tab-btn").forEach((btn) => {
+        if (btn.dataset.admtab === tabKey) {
+          btn.classList.add("bg-royalGold", "text-emeraldDeep", "font-semibold");
+          btn.classList.remove("bg-midnightNavy/70", "text-warmIvory/80");
+        } else {
+          btn.classList.remove("bg-royalGold", "text-emeraldDeep", "font-semibold");
+          btn.classList.add("bg-midnightNavy/70", "text-warmIvory/80");
+        }
+      });
+
+      const contentEl = document.getElementById("admissions-tab-content");
+      if (contentEl) {
+        contentEl.innerHTML = `
+          <h4 class="font-editorial text-xl sm:text-2xl text-warmIvory">${data.title}</h4>
+          <ul class="space-y-3">
+            ${data.items.map((item) => `
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-royalGold mt-2 shrink-0"></span>
+                <span>${item}</span>
+              </li>
+            `).join("")}
+          </ul>
+        `;
+      }
+    }
+
+    function setupEnquiryForm() {
+      const form = document.getElementById("enquiry-form");
+      if (!form) return;
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const parentName = document.getElementById("parentName").value.trim();
+        const studentName = document.getElementById("studentName").value.trim();
+        const studentAge = document.getElementById("studentAge").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        let valid = true;
+        const setErr = (id, msg) => {
+          const el = document.getElementById(`err-${id}`);
+          if (!el) return;
+          if (msg) {
+            el.textContent = msg;
+            el.classList.remove("hidden");
+            valid = false;
+          } else {
+            el.classList.add("hidden");
+          }
+        };
+
+        setErr("parentName", parentName.length < 2 ? "Sila masukkan nama ibu bapa atau penjaga." : "");
+        setErr("studentName", studentName.length < 2 ? "Sila masukkan nama bakal pelajar." : "");
+        const ageNum = parseInt(studentAge, 10);
+        setErr("studentAge", isNaN(ageNum) || ageNum < 5 || ageNum > 25 ? "Umur sah antara 5 hingga 25 tahun." : "");
+        setErr("phone", !/^[0-9+\-\s]{8,16}$/.test(phone) ? "Sila masukkan nombor telefon yang sah." : "");
+        setErr("email", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "Sila masukkan alamat e-mel yang sah." : "");
+        setErr("message", message.length < 5 ? "Sila nyatakan pertanyaan anda dengan ringkas." : "");
+
+        if (!valid) {
+          showToast("Sila semak dan lengkapkan ruangan yang bertanda merah.");
+          return;
+        }
+
+        const summary = [
+          `Pertanyaan Kemasukan — ${SCHOOL_CONFIG.identity.schoolName}`,
+          `Nama Ibu Bapa/Penjaga: ${parentName}`,
+          `Nama Bakal Pelajar: ${studentName} (${ageNum} tahun)`,
+          `No. Telefon: ${phone}`,
+          `E-mel: ${email}`,
+          `Pertanyaan: ${message}`
+        ].join("\n");
+
+        document.getElementById("form-demo-summary").textContent = summary;
+        document.getElementById("form-demo-result").classList.remove("hidden");
+        showToast("Pengesahan borang berjaya (Mod Demonstrasi).");
+      });
+    }
+
+    function handleWhatsAppInquiry() {
+      const waNum = SCHOOL_CONFIG.contact.whatsappNumber.replace(/[^0-9]/g, "");
+      if (!waNum) {
+        showToast("Nombor WhatsApp rasmi belum dikonfigurasikan dalam SCHOOL_CONFIG.");
+        return;
+      }
+      const parentName = document.getElementById("parentName")?.value.trim() || "[Nama Penjaga]";
+      const studentName = document.getElementById("studentName")?.value.trim() || "[Nama Pelajar]";
+      const text = encodeURIComponent(
+        `Assalamualaikum, saya ${parentName} ingin bertanya mengenai pendaftaran untuk ${studentName} di ${SCHOOL_CONFIG.identity.schoolName}.`
+      );
+      window.open(`https://wa.me/${waNum}?text=${text}`, "_blank", "noopener,noreferrer");
+    }
+
+    let toastTimeout = null;
+    function showToast(msg) {
+      const banner = document.getElementById("toast-banner");
+      const text = document.getElementById("toast-text");
+      if (!banner || !text) return;
+      text.textContent = msg;
+      banner.classList.remove("hidden");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add("hidden");
+      }, 3600);
+    }
+
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeLightbox();
+        closeDetailModal();
+      }
+    });
+
+    window.addEventListener("scroll", onPageScroll, { passive: true });
+
+    window.addEventListener("load", () => {
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+      renderDynamicSections();
+      setupEnquiryForm();
+      onPageScroll();
+    });
+  </script>
+</body>
+</html>
